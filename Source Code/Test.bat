@@ -2,7 +2,7 @@
 SetLocal EnableDelayedExpansion
 cls
 
-Title Fn.dll Demo File by TheBATeam - www.thebateam.org
+Title Fn.dll Demo File by TheBATeam ^(Now Batch-Man^) - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Mode 80,25
